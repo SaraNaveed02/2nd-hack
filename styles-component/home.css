@@ -1,0 +1,297 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #111;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 40px;
+  border-bottom: 1px solid #eee;
+}
+
+.left {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+}
+
+.search {
+  padding: 8px 14px;
+  width: 220px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.nav a {
+  color: #444;
+}
+
+.active {
+  color: #2563eb;
+}
+
+.badge-new {
+  background: #e0e7ff;
+  color: #2563eb;
+  padding: 2px 6px;
+  border-radius: 10px;
+  font-size: 10px;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+/* HERO */
+.hero {
+  padding: 40px;
+}
+
+.tutorial {
+  font-size: 13px;
+  color: #2563eb;
+}
+
+.hero h1 {
+  font-size: 34px;
+  margin: 10px 0;
+}
+
+.hero p {
+  color: #666;
+}
+
+/* LAYOUT */
+.container {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+}
+
+.sidebar h4 {
+  font-size: 14px;
+  margin: 20px 0 10px;
+  color: #2563eb;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  font-size: 14px;
+  padding: 6px 0;
+  color: #444;
+}
+
+/* CONTENT */
+.content {
+  flex: 1;
+}
+
+/* TAGS */
+.tags {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.tags span {
+  border: 1px solid #ddd;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+/* POST */
+.post {
+  display: flex;
+  justify-content: start;
+  gap: 30px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 30px;
+  margin-bottom: 30px;
+  align-items: flex-start;
+}
+
+.post-text {
+  max-width: 600px;
+  margin-top: 10px;
+}
+
+.date {
+  color: #2563eb;
+  font-size: 13px;
+}
+
+.post h2 {
+  margin: 8px 0;
+  font-size: 22px;
+}
+
+.post p {
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.meta {
+  display: flex;
+  gap: 15px;
+  font-size: 13px;
+  align-items: center;
+}
+
+.pill {
+  background: #e0e7ff;
+  color: #1e40af;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+.pill.gray {
+  background: #f3f4f6;
+  color: #333;
+}
+
+.read {
+  color: #2563eb;
+}
+
+.post-img img,
+.post-image {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+
+.blue {
+  background: #2563eb;
+  opacity: 0.9;
+}
+
+/* NEWSLETTER */
+.newsletter {
+  background: #f9fafb;
+  padding: 30px;
+  border-radius: 14px;
+  margin-top: 50px;
+}
+
+.newsletter .up {
+  color: #2563eb;
+  font-size: 13px;
+}
+
+.newsletter h3 {
+  margin: 10px 0;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.form input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.form button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+}
+/* Container ko align karein */
+.posts-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px; /* Posts ke darmiyan fasla */
+  padding-top: 20px;
+}
+
+/* Har post ko Flexbox banayein */
+.post {
+  display: flex !important; /* Image aur content ko ek line mein laane ke liye */
+  gap: 30px; /* Image aur text ke darmiyan gap */
+  align-items: flex-start;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #f0f0f0; /* Divider line */
+}
+
+/* Image ki sizing sahi karein */
+.post-image {
+  width: 400px !important; /* Screen shot ke mutabiq bari image */
+  height: 250px !important;
+  object-fit: cover;
+  border-radius: 12px;
+  flex-shrink: 0; /* Image ko pichakne se rokta hai */
+}
+
+/* Content area ko organize karein */
+.post-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1; /* Baqi bachi hui jagah text le lega */
+}
+
+.post-title {
+  font-size: 24px;
+  font-weight: 800;
+  margin: 0;
+  color: #000;
+}
+
+.post-description {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.post-category {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a1a;
+  background: #f3f4f6;
+  padding: 4px 12px;
+  border-radius: 20px;
+  width: fit-content;
+}

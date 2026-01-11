@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coranu Blog</title>
+  <link rel="stylesheet" href="./styles-component/home.css">
+  
+  <link
+    href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Coming+Soon&family=Handjet:wght@100..900&family=Instrument+Serif:ital@0;1&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400..700;1,400..700&family=Noto+Nastaliq+Urdu:wght@400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Press+Start+2P&family=Roboto:ital,wght@0,100..900;1,100..900&family=Shadows+Into+Light&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+<section>  <!-- HEADER -->
+<header class="header">
+  <div class="left">
+    <div class="logo">● Coranu</div>
+    <input class="search" placeholder="search..." />
+  </div>
+
+  <nav class="nav">
+    <a href="#">Home</a>
+    <a href="#">Market</a>
+    <a class="active" >Blog</a>
+    <a href="#" >Career <span class="badge-new">new</span></a>
+    <button id="logout" class="btn-primary" style="background: #dc2626; margin-right: 10px;">
+      Logout
+    </button>
+    <button  href="./userDashborad.html" class="btn-primary " >
+      <a href="./userDashborad.html" style="color: white; list-style: none; text-decoration: none;">
+        Dashboard
+      </a>
+    </button>
+  </nav>
+</header>
+
+<section class="hero">
+  <a class="tutorial">See Coranu Tutorial ↗</a>
+  <h1>Insights from our team</h1>
+  <p>Powerful Trading Tools and Features for Experienced Investors</p>
+</section>
+
+<!-- MAIN -->
+<main class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h4>Blog Topics</h4>
+    <ul>
+      <li>Company</li>
+      <li>Design</li>
+      <li>Technology</li>
+      <li>Crypto</li>
+      <li>Artificial Intelligence</li>
+      <li>Work</li>
+    </ul>
+
+    <h4>Guide and Tools</h4>
+    <ul>
+      <li>Guidelines</li>
+      <li>Mentorship</li>
+      <li>Tutorials</li>
+      <li>Training</li>
+      <li>Career</li>
+      <li>Self Care</li>
+    </ul>
+  </aside>
+
+  <!-- CONTENT -->
+  <section class="content">
+
+    <!-- TAGS -->
+    <div class="tags">
+      <span>Design Thinking</span>
+      <span>Technology</span>
+      <span>Web3</span>
+      <span>Programming</span>
+      <span>AI</span>
+    </div>
+<!-- post -->
+    <div id="blog-container" class="posts-container"></div>
+    
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+      <small class="up">Stay up to date</small>
+      <h3>Join Our Newsletter</h3>
+      <div class="form">
+        <input placeholder="Enter your email..." />
+        <button>Submit</button>
+      </div>
+      <small>*You can unsubscribe anytime</small>
+    </section></section>
+  <script src="./functional-component/home.js" type="module"></script>
+</body>
+
+</html>

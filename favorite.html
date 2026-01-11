@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Favorite Images 💜</title>
+  <link rel="stylesheet" href="./styles-component/fav.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h1>💜 My Favorites</h1>
+    <a href="home.html" class="back-btn">← Back to Gallery</a>
+  </nav>
+
+  <!-- Favorites Gallery -->
+  <section class="section-5">
+    <div class="imgdiv" id="favGallery"></div>
+  </section>
+
+  <!-- JavaScript -->
+  <script>
+    const favGallery = document.getElementById("favGallery");
+    const favorites = JSON.parse(localStorage.getItem("favorites")) || [];
+
+    if (favorites.length === 0) {
+      favGallery.innerHTML = "<h2 class='no-fav'>No favorites added yet 💜</h2>";
+    } else {
+      favorites.forEach((url) => {
+        const div = document.createElement("div");
+        div.classList.add("img-box");
+
+        const img = document.createElement("img");
+        img.src = url;
+        img.alt = "Favorite image";
+
+        // Delete button
+        const delBtn = document.createElement("button");
+        delBtn.className = "del-btn";
+        delBtn.innerHTML = "🗑";
+        delBtn.addEventListener("click", () => {
+          const updated = favorites.filter((f) => f !== url);
+          localStorage.setItem("favorites", JSON.stringify(updated));
+          div.remove();
+          if (updated.length === 0) {
+            favGallery.innerHTML = "<h2 class='no-fav'>No favorites added yet 💜</h2>";
+          }
+        });
+
+        div.appendChild(img);
+        div.appendChild(delBtn);
+        favGallery.appendChild(div);
+      });
+    }
+  </script>
+</body>
+</html>
